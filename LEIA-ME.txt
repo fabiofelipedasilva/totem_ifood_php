@@ -1,0 +1,37 @@
+TOTEM DE PEDIDOS - PHP + SQLITE
+
+REQUISITOS
+- PHP 8.0 ou superior (recomendado)
+- Extensão PDO_SQLite habilitada
+- Apache/Nginx ou servidor embutido do PHP
+
+COMO EXECUTAR LOCALMENTE
+1. Extraia a pasta totem_ifood.
+2. Abra o terminal dentro da pasta.
+3. Execute: php -S 0.0.0.0:8000
+4. No navegador, acesse:
+   Totem:   http://localhost:8000/index.php
+   Cozinha: http://localhost:8000/cozinha.php
+   Painel:  http://localhost:8000/painel.php
+
+COMO FUNCIONA
+1. O entregador digita o número no totem e entra na fila.
+2. A cozinha abre cozinha.php e clica em "Marcar como pronto".
+3. O pedido aparece em verde no painel painel.php.
+4. Quando o entregador retirar o pedido, a cozinha clica em
+   "Marcar como retirado". Ele deixa de aparecer no painel.
+
+BANCO DE DADOS
+O arquivo database.sqlite é criado automaticamente na primeira execução.
+Faça backup desse arquivo para preservar os registros.
+
+REDE LOCAL
+Para usar em vários dispositivos, hospede o projeto em um computador/servidor
+da loja e acesse pelo IP local desse computador, por exemplo:
+http://192.168.0.100:8000/index.php
+
+IMPORTANTE
+- Não exponha o servidor PHP diretamente à internet sem autenticação e HTTPS.
+- Esta é uma versão inicial simples. Para uso comercial, recomenda-se adicionar
+  login para cozinha/administrador, proteção CSRF, registro de auditoria e
+  rotina de limpeza/backup do banco.
