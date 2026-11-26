@@ -26,11 +26,11 @@ Sistema web em PHP para autoatendimento/totem de pedidos, acompanhamento/gestão
 
 4. Acesse no navegador:
 
-Aplicação principal: http://localhost:8000/index.php
+Aplicação principal: `http://localhost:8000/index.php`
 
-Painel: http://localhost:8000/painel.php
+Painel: `http://localhost:8000/painel.php`
 
-Cozinha: http://localhost:8000/cozinha.php
+Cozinha: `http://localhost:8000/cozinha.php`
 
 
 
