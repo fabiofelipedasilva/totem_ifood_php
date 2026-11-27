@@ -14,23 +14,11 @@ Sistema web em PHP para autoatendimento/totem de pedidos, acompanhamento/gestão
 - `style.css` — Estilos visuais da interface.
 - `LEIA-ME.txt` — Notas/instruções iniciais do repositório.
 
-## Como Executar Localmente
-
-1. Certifique-se de ter o **PHP** (com suporte a **PDO SQLite** / **SQLite3**) instalado no ambiente.
-2. Revise as configurações em `config.php`, se necessário.
-3. Na raiz do projeto, inicie o servidor embutido do PHP:
-
-   ```bash
-   php -S localhost:8000
 
 
-4. Acesse no navegador:
 
-Aplicação principal: `http://localhost:8000/index.php`
+Para ver o projeto acesse no navegador: [https://fastfoodtotem.netlify.app/](https://fastfoodtotem.netlify.app/)
 
-Painel: `http://localhost:8000/painel.php`
-
-Cozinha: `http://localhost:8000/cozinha.php`
 
 
 
